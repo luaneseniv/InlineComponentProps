@@ -2,9 +2,9 @@
 
 using UnrealBuildTool;
 
-public class InlineCompProps : ModuleRules
+public class InlineComponentProps : ModuleRules
 {
-	public InlineCompProps(ReadOnlyTargetRules Target) : base(Target)
+	public InlineComponentProps(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
 		
@@ -26,7 +26,7 @@ public class InlineCompProps : ModuleRules
 			new string[]
 			{
 				"Core",
-				// ... add other public dependencies that you statically link with here ...
+				
 			}
 			);
 			
@@ -38,7 +38,8 @@ public class InlineCompProps : ModuleRules
 				"Engine",
 				"Slate",
 				"SlateCore",
-				// ... add private dependencies that you statically link with here ...	
+				"DetailCustomizations",
+				"DeveloperSettings"
 			}
 			);
 		
@@ -46,7 +47,7 @@ public class InlineCompProps : ModuleRules
 		DynamicallyLoadedModuleNames.AddRange(
 			new string[]
 			{
-				// ... add any modules that your module loads dynamically here ...
+				
 			}
 			);
 	}

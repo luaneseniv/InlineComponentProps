@@ -2,7 +2,7 @@
 	"FileVersion": 3,
 	"Version": 1,
 	"VersionName": "1.0",
-	"FriendlyName": "InlineCompProps",
+	"FriendlyName": "InlineComponentProps",
 	"Description": "Expose Components' properties directly in Actor's details panel",
 	"Category": "Editor",
 	"CreatedBy": "Luan Nguyen",
@@ -16,9 +16,9 @@
 	"Installed": false,
 	"Modules": [
 		{
-			"Name": "InlineCompProps",
+			"Name": "InlineComponentProps",
 			"Type": "Editor",
-			"LoadingPhase": "Default"
+			"LoadingPhase": "PostEngineInit"
 		}
 	]
 }

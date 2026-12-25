@@ -4,11 +4,14 @@
 
 #include "Modules/ModuleManager.h"
 
-class FInlineCompPropsModule : public IModuleInterface
+DECLARE_LOG_CATEGORY_EXTERN(LogInlineComponentProps, Log, All);
+
+class FInlineComponentPropsModule : public IModuleInterface
 {
 public:
 
 	/** IModuleInterface implementation */
 	virtual void StartupModule() override;
 	virtual void ShutdownModule() override;
+
 };
