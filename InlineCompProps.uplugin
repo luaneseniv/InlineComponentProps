@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "InlineCompProps",
+	"Description": "Expose Components' properties directly in Actor's details panel",
+	"Category": "Editor",
+	"CreatedBy": "Luan Nguyen",
+	"CreatedByURL": "https://github.com/luaneseniv",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "InlineCompProps",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
