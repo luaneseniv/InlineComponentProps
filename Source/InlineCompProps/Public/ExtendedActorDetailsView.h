@@ -14,7 +14,7 @@ public:
     {
     }
 
-    static TSharedRef<IDetailCustomization> MakeInstance(UClass* InComponentBaseClass)
+    static TSharedRef<IDetailCustomization> MakeInstance(TSubclassOf<UActorComponent> InComponentBaseClass)
     {
         return MakeShared<FExtendedActorDetailsView>(InComponentBaseClass);
     }

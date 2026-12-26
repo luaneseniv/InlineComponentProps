@@ -13,14 +13,14 @@ void FInlineComponentPropsModule::StartupModule()
 	FPropertyEditorModule& PropEditorModule = FModuleManager::LoadModuleChecked<FPropertyEditorModule>("PropertyEditor");
 
 	PropEditorModule.RegisterCustomClassLayout(
-		"AActor",
-		FOnGetDetailCustomizationInstance::CreateStatic(&FExtendedActorDetailsView::MakeInstance, UActorComponent::StaticClass()));
+		AActor::StaticClass()->GetFName(),
+		FOnGetDetailCustomizationInstance::CreateStatic(&FExtendedActorDetailsView::MakeInstance, TSubclassOf<UActorComponent>(UActorComponent::StaticClass())));
 }
 
 void FInlineComponentPropsModule::ShutdownModule()
 {
 	FPropertyEditorModule& PropEditorModule = FModuleManager::LoadModuleChecked<FPropertyEditorModule>("PropertyEditor");
-	PropEditorModule.UnregisterCustomClassLayout("AActor");
+	PropEditorModule.UnregisterCustomClassLayout(AActor::StaticClass()->GetFName());
 }
 
 
