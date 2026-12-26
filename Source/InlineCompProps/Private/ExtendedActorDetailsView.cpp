@@ -11,6 +11,23 @@ void FExtendedActorDetailsView::CustomizeDetails(IDetailLayoutBuilder& DetailBui
         return;
     }
 
+    /**
+    * Maps components by their specific class type.
+    * The ComponentBaseClass can have multiple subclasses, this map groups
+    * components found in actor into separate categories based on their actual class.
+    * 
+    * *** example:
+    * If APlayerCharacter has 3 components that are inheriting from UComponentBaseClass:
+    *   1. UHealthComponent
+    *   2. UAttackComponent
+    *   3. UTagComponent
+    * 
+    * => Creates 3 categories in the actor's details panel,
+    *   displaying each component under its respective class name:
+    *       >[  Health Component    ]
+    *       >[  Attack Component    ]
+    *       >[   Tag Component      ]
+    */
     TMap<UClass*, TArray<UObject*>> ComponentsByClassMap;
 
     // find and classify components by class
@@ -28,7 +45,6 @@ void FExtendedActorDetailsView::CustomizeDetails(IDetailLayoutBuilder& DetailBui
         {
             ComponentsByClassMap.FindOrAdd(Component->GetClass()).Add(Component);
         }
-        
     }
 
     if (ComponentsByClassMap.IsEmpty())
