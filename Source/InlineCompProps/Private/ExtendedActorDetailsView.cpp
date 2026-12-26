@@ -65,7 +65,6 @@ void FExtendedActorDetailsView::CustomizeDetails(IDetailLayoutBuilder& DetailBui
 
         FAddPropertyParams PropParams;
         {
-            PropParams.ForceShowProperty();
             PropParams.HideRootObjectNode(true);
             PropParams.UniqueId(CategoryName);
         }
