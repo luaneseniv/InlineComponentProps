@@ -3,7 +3,6 @@
 
 #include "IDetailCustomization.h"
 
-
 class UActorComponent;
 
 class FExtendedActorDetailsView : public IDetailCustomization
@@ -21,6 +20,7 @@ public:
 
 protected:
     void CustomizeDetails(IDetailLayoutBuilder& DetailBuilder);
+
 
 private:
     TSubclassOf<UActorComponent> ComponentBaseClass;

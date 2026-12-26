@@ -3,6 +3,7 @@
 #pragma once
 
 #include "Modules/ModuleManager.h"
+#include "ActorDetailsDelegates.h"
 
 DECLARE_LOG_CATEGORY_EXTERN(LogInlineComponentProps, Log, All);
 
@@ -22,6 +23,8 @@ public:
 
 	void RegisterCustomDetailsPanel();
 	void UnregisterCustomDetailsPanel();
+
+	void CustomizeDetailsAActor(IDetailLayoutBuilder& DetailBuilder, const FGetSelectedActors& GetSelectedActors);
 
 private:
 	FName CachedActorClassName = NAME_None;
